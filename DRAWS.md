@@ -5,4 +5,4 @@ One row per weekly draw: the date, every entry that was in it, and the winner. W
 
 | Date | Entries in the draw | Winner |
 |---|---|---|
-_No draws yet._
+| 2026-12-20 | #1 | #1 (JerzDynastyS3 · Oklahoma · 2034) |
